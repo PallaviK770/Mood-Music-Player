@@ -1,6 +1,31 @@
-# Welcome to Your Miaoda Project
+# Mood Music Player
+
+A full-stack web application that provides personalized music recommendations based on user's emotional state. The system integrates with YouTube for music playback and delivers an adaptive music experience with dynamic UI themes that respond to mood selections.
 
 ## Project Info
+
+Mood Music Player is a modern web application that helps users discover and enjoy music tailored to their current emotional state. With 8 different mood options and a curated library of songs, users can generate personalized playlists, save favorites, and track their listening history.
+
+### Key Features
+
+- **User Authentication**: Secure registration and login system with role-based access control
+- **Mood Selection**: Choose from 8 predefined moods (Happy, Calm, Sad, Energetic, Romantic, Focused, Melancholic, Excited)
+- **Music Recommendations**: AI-powered playlist generation based on selected mood
+- **YouTube Integration**: Seamless music playback using YouTube embedded player
+- **Favorites Management**: Save and organize your favorite songs
+- **Listening History**: Track mood selections and playlist history
+- **Dynamic Theming**: UI automatically adapts colors and styling based on selected mood
+- **Admin Panel**: User management and role assignment for administrators
+- **Responsive Design**: Optimized for both desktop and mobile devices
+
+### Technology Stack
+
+- **Frontend**: React 18, TypeScript, Vite
+- **UI Framework**: shadcn/ui components with Tailwind CSS
+- **Backend**: Supabase (PostgreSQL database, Authentication, Row Level Security)
+- **Music Playback**: YouTube Embedded Player (react-youtube)
+- **State Management**: React Context API
+- **Routing**: React Router v6
 
 ## Project Directory
 
@@ -35,7 +60,49 @@
 
 ## Tech Stack
 
-Vite, TypeScript, React, Supabase
+Vite, TypeScript, React, Supabase, shadcn/ui, Tailwind CSS, YouTube API
+
+## Getting Started
+
+### First Time Setup
+
+1. **Register an Account**: 
+   - Navigate to the login page
+   - Click on "Sign Up" tab
+   - Enter a username (letters, numbers, and underscores only) and password (minimum 6 characters)
+   - The first registered user automatically becomes an admin
+
+2. **Select Your Mood**:
+   - After logging in, click "Select Your Mood" on the home page
+   - Choose one of the 8 mood options that matches your current emotional state
+   - Click "Generate Playlist" to create a personalized playlist
+
+3. **Enjoy Music**:
+   - Your playlist will automatically start playing
+   - Use the player controls to play, pause, skip songs
+   - Click the heart icon to add songs to your favorites
+
+### User Features
+
+- **Home**: Overview of the application with quick access to all features
+- **Mood Selection**: Choose your current mood and generate playlists
+- **Playlists**: View and manage all your generated playlists
+- **Favorites**: Access your collection of favorite songs
+- **History**: Review your mood selections and listening history
+- **Theme Toggle**: Switch between light and dark mode using the moon/sun icon in the header
+
+### Admin Features
+
+- **Admin Panel**: Access via the user menu (Shield icon)
+- **User Management**: View all registered users
+- **Role Assignment**: Change user roles between 'user' and 'admin'
+
+### Important Notes
+
+- **First User**: The first person to register automatically becomes an admin
+- **Admin Access**: Only admins can access the Admin Panel
+- **Mood Themes**: The UI colors automatically change based on your selected mood
+- **YouTube Playback**: Songs are played using YouTube embedded player
 
 ## Development Guidelines
 
